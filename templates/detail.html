@@ -263,7 +263,7 @@
               <span class="price-old me-2">{{ product.original_price }}</span>
               <span class="price-now">{{ product.display_price }}</span>
             {% else %}
-              <span class="price-now">{{ product.display_price }}</span>
+              <span class="price-now">{{ product.display_price }} Rs</span>
             {% endif %}
           </div>
           {% if product.discount_price %}<span class="sale-tag"><i class="bi bi-lightning-fill me-1"></i>Sale</span>{% endif %}
